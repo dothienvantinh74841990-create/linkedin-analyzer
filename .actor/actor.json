@@ -1,0 +1,7 @@
+{
+  "actorSpecification": "1.0",
+  "name": "linkedin-profile-analyzer",
+  "title": "LinkedIn Profile Analyzer",
+  "description": "Analyze LinkedIn profiles to extract key information, skills, and insights.",
+  "version": "0.1.0"
+}

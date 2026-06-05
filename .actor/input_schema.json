@@ -1,0 +1,15 @@
+{
+  "title": "LinkedIn Profile Analyzer Input",
+  "description": "Enter a LinkedIn profile URL to analyze.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "profileUrl": {
+      "title": "LinkedIn Profile URL",
+      "type": "string",
+      "description": "Full LinkedIn profile URL",
+      "examples": ["https://www.linkedin.com/in/satyanadella/"]
+    }
+  },
+  "required": ["profileUrl"]
+}

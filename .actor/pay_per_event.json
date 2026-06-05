@@ -1,0 +1,12 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor Start",
+    "eventDescription": "Charged when the Actor starts running.",
+    "eventPriceUsd": 0.10
+  },
+  "profile-analyzed": {
+    "eventTitle": "Profile Analyzed",
+    "eventDescription": "Flat fee for analyzing a LinkedIn profile.",
+    "eventPriceUsd": 0.50
+  }
+}
